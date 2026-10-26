@@ -8,7 +8,7 @@ A comprehensive, real-time hotel and restaurant management system with multiple 
 - [Architecture](#architecture)
 - [System Requirements](#system-requirements)
 - [Installation & Setup](#installation--setup)
-- [Running the Application](#running-the-application)
+- [Running the Application](#running-the-application) 
 - [Project Structure](#project-structure)
 - [Technologies Used](#technologies-used)
 - [Features](#features)
